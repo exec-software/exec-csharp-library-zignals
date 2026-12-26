@@ -8,6 +8,8 @@ router and depends only on the .NET runtime.
 The project and C# namespace are both `Execute.Library.Signals`. The library
 targets .NET 8.
 
+[Support Execute Software on Ko-fi](https://ko-fi.com/execsoftware)
+
 ## Run the example
 
 From the repository root, use the .NET 8 SDK to build and run the
@@ -91,7 +93,7 @@ release number used by the [version script](scripts/bump-version.sh).
 ## Project information
 
 [Contributing](CONTRIBUTING.md) · [Contributors](CONTRIBUTORS.md) ·
-[Security](SECURITY.md) · [Support on Ko-fi](https://ko-fi.com/execsoftware)
+[Security](SECURITY.md)
 
 For enterprise licensing and support, contact
 [Execute Software](mailto:admin@executesoftware.com).
