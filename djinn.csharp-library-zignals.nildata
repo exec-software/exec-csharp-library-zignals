@@ -1,0 +1,29 @@
+nildata 1
+object
+  schema is "djinn.project.v1"
+  name is "csharp-library-zignals"
+  version is "v1"
+  build is an object
+    driver is "project"
+    versionFile is "VERSION"
+    licenseFile is "LICENSE"
+    packageFiles is an array
+      item is "Execute.Library.Signals.sln"
+      item is "Execute.Library.Signals"
+      item is "Execute.Library.Signals.Sandbox"
+      item is "Execute.Library.Signals.Tests"
+    end array
+    command is an array
+      item is "dotnet"
+      item is "build"
+      item is "Execute.Library.Signals.sln"
+      item is "--no-restore"
+    end array
+    test is an array
+      item is "dotnet"
+      item is "test"
+      item is "Execute.Library.Signals.sln"
+      item is "--no-build"
+    end array
+  end object
+end object

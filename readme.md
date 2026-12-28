@@ -98,3 +98,7 @@ release number used by the [version script](scripts/bump-version.sh).
 For enterprise licensing and support, contact
 [Execute Software](mailto:admin@executesoftware.com).
 Zignals is distributed under the [MIT License](LICENSE).
+
+## Source package
+
+[Package Zignals with Djinn](docs/djinn.md).

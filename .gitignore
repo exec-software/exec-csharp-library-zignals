@@ -42,3 +42,6 @@ bld/
 msbuild.log
 msbuild.err
 msbuild.wrn
+
+# Local Djinn packages and build outputs
+/.execute/djinn-void/
